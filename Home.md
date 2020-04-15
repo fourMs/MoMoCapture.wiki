@@ -1,0 +1,1 @@
+This wiki is for documenting the MoMoCapture app that is being developed in the [fourMs Lab](http://fourms.uio.no/) at University of Oslo. It was originally developed for [MusicLab](https://www.uio.no/ritmo/english/news-and-events/events/musiclab/) events, but is also used for other data collection procedures. 
