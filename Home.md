@@ -1,11 +1,15 @@
 This wiki is for documenting the MoMoCapture app that is being developed in the [fourMs Lab](http://fourms.uio.no/) at University of Oslo. It was originally developed for [MusicLab](https://www.uio.no/ritmo/english/news-and-events/events/musiclab/) events, but is also used for other data collection procedures.
 
-## Recorded data
+## Recorded Data
 
 The recorded data are packaged into a zip-file with two CSV files:
 
 - deviceID.deviceMotion.csv
 - deviceID.geoLocation.csv
+
+These are described more below.
+
+### Inertial Data
 
 The CSV file containing motion data consists of columns with the following variables:
 
@@ -18,15 +22,16 @@ The CSV file containing motion data consists of columns with the following varia
 - beta: rotation in the X direction
 - gamma: rotation in the Y direction
 
+The specification of the inertial sensor readings is documented in the [W3C DeviceOrientation Event Specification](https://w3c.github.io/deviceorientation/spec-source-orientation.html), and can be seen in the image below.
+
+![Orientation](figures/mobile_acc_gyro.png)
+
+
+### The Geolocation Data
+
 The CSV file containing GPS data consists of the following columns:
 
 - time: the epoch timestamp. It can be converted [online](https://www.epochconverter.com/) or in your programming language of choice.
 - lat: the GPS latitude, ranging from 0 to 90  (in decimal degrees). It can be converted [online](https://www.latlong.net/Show-Latitude-Longitude.html).
 - long: the GPS longitude, ranging from 0 to 180  (in decimal degrees).
 - accuracy: the accuracy of the GPS measurement (in meters)
-
-## Orientation of data
-
-The specification of the inertial sensor readings is documented in the [W3C DeviceOrientation Event Specification](https://w3c.github.io/deviceorientation/spec-source-orientation.html), and can be seen in the image below.
-
-![Orientation](figures/mobile_acc_gyro.png)
