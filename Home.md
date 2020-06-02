@@ -26,6 +26,7 @@ The specification of the inertial sensor readings is documented in the [W3C Devi
 
 ![Orientation](figures/mobile_acc_gyro.png)
 
+The iOS 13 version does not have the rotation information (alpha, beta, gamma). So for this OS, the orientation information (also alpha, beta, gamma) is sent in an additional file following the [official documentation](https://w3c.github.io/deviceorientation/spec-source-orientation.html).
 
 ### The Geolocation Data
 
@@ -35,3 +36,7 @@ The CSV file containing GPS data consists of the following columns:
 - lat: the GPS latitude, ranging from 0 to 90  (in decimal degrees). It can be converted [online](https://www.latlong.net/Show-Latitude-Longitude.html).
 - long: the GPS longitude, ranging from 0 to 180  (in decimal degrees).
 - accuracy: the accuracy of the GPS measurement (in meters)
+
+## Questionnaires
+
+If the form contains a question with the text 'userID' the app will put the userID in this field and disable the field for editing. It is recommended to use this feature as this is the only way to match pre/post questionnaire and the data.
