@@ -35,7 +35,7 @@ The CSV file containing GPS data consists of the following columns:
 - time: the epoch timestamp. It can be converted [online](https://www.epochconverter.com/) or in your programming language of choice.
 - lat: the GPS latitude, ranging from 0 to 90  (in decimal degrees). It can be converted [online](https://www.latlong.net/Show-Latitude-Longitude.html).
 - long: the GPS longitude, ranging from 0 to 180  (in decimal degrees).
-- accuracy: the accuracy of the GPS measurement (in meters) (more information on this value [here](https://developer.android.com/reference/android/location/Location#getAccuracy())
+- accuracy: the accuracy of the GPS measurement (in meters) (more information on this value [here](https://developer.android.com/reference/android/location/Location#getAccuracy()).)
 
 ## Questionnaires
 
