@@ -40,3 +40,5 @@ The CSV file containing GPS data consists of the following columns:
 ## Questionnaires
 
 If the form contains a question with the text 'userID' the app will put the userID in this field and disable the field for editing. It is recommended to use this feature as this is the only way to match pre/post questionnaire and the data.
+
+Currently the matrix question and linear scale features of Nettskjema are not implemented in the questionnaire functionality.
