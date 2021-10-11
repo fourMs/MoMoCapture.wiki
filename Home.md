@@ -28,8 +28,8 @@ The specification of the inertial sensor readings is documented in the [W3C Devi
 
 The iOS 13 version does not have the rotation information (alpha, beta, gamma). So for this OS, the orientation information (also alpha, beta, gamma) is sent in an additional file following the [official documentation](https://w3c.github.io/deviceorientation/spec-source-orientation.html).
 
-Units: The Android IMU sensors report acceleration in m/s<sup>2</sup> ( [Android documentation] )(https://developer.android.com/guide/topics/sensors/sensors_motion).
-The Apple IMU sensors report acceleration in "increments of the gravitational acceleration, with the value 1.0 representing an acceleration of 9.8 meters per second (per second) in the given direction" ( [Apple documentation] )(https://developer.apple.com/documentation/coremotion/getting_raw_accelerometer_events).
+Units: The Android IMU sensors report acceleration in m/s<sup>2</sup> ([Android documentation](https://developer.android.com/guide/topics/sensors/sensors_motion)).
+The Apple IMU sensors report acceleration in "increments of the gravitational acceleration, with the value 1.0 representing an acceleration of 9.8 meters per second (per second) in the given direction" ([Apple documentation](https://developer.apple.com/documentation/coremotion/getting_raw_accelerometer_events)).
 
 ### The Geolocation Data
 
