@@ -7,7 +7,7 @@ The recorded data are packaged into a zip-file with two CSV files:
 - **Device motion:** ISOdate_deviceID_dm.csv
 - **GeoLocalization:** ISOdate_deviceID_gl.csv
 
-Where *ISOdate* is a date in [ISO format](https://en.wikipedia.org/wiki/ISO_8601) but using a dash (-) instead of a colon (:) due to file naming restrictions. This format is the date and time in UTC YYYY-MM-DDThh-mm-ss.SSSZ. The *deviceID* is the identifier for the device, which means that all the files with this same ID belongs to the same device. (e.g. 2022-01-16T11-56-49.415Z_c67e7e60-e905-377a-1134-d65f2dba5ee9_dm.csv) 
+Where *ISOdate* is a date in [ISO format](https://en.wikipedia.org/wiki/ISO_8601) but using a dash (-) instead of a colon (:) due to file naming restrictions. This format is the date and time in UTC *YYYY-MM-DDThh-mm-ss.SSSZ*. The *deviceID* is the identifier for the device, which means that all the files with this same ID belongs to the same device. (e.g. 2022-01-16T11-56-49.415Z_c67e7e60-e905-377a-1134-d65f2dba5ee9_dm.csv) 
 
 The data fileds are described more below.
 
