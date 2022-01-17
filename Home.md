@@ -17,7 +17,9 @@ The CSV file containing motion data consists of columns with the following varia
 
 - timestamp: The date and time in ISO format YYYY-MM-DDThh:mm:ss.SSSZ.
 
-%the epoch timestamp that is returned from the device. It can be converted [online](https://www.epochconverter.com/) or in your programming language of choice.
+<!---
+the epoch timestamp that is returned from the device. It can be converted [online](https://www.epochconverter.com/) or in your programming language of choice.
+-->
 
 - time: a time marker from the device (in milliseconds), which resets to zero when the hardware initializes and is incremented over time (it might be more precise than the timestamp).
 - x: accelerometer data in the X direction
