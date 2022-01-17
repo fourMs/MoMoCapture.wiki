@@ -4,16 +4,19 @@ This wiki is for documenting the MoMoCapture app that is being developed in the 
 
 The recorded data are packaged into a zip-file with two CSV files:
 
-- deviceID.deviceMotion.csv
-- deviceID.geoLocation.csv
+- **Device motion:** ISOdate_deviceID_dm.csv
+- **GeoLocalization: ** ISOdate_deviceID_gl.csv
 
-These are described more below.
+Where *ISOdate* is a date in [ISO format](https://en.wikipedia.org/wiki/ISO_8601) but using a dash (-) instead of a colon (:) due to file naming restrictions. This format is the date and time in UTC YYYY-MM-DDThh-mm-ss.SSSZ. The *deviceID* is the identifier for the device, which means that all the files with this same ID belongs to the same device. (e.g. 2022-01-16T11-56-49.415Z_c67e7e60-e905-377a-1134-d65f2dba5ee9_dm.csv) 
+
+The data fileds are described more below.
 
 ### Inertial Data
 
 The CSV file containing motion data consists of columns with the following variables:
 
-- timestamp: the epoch timestamp that is returned from the device. It can be converted [online](https://www.epochconverter.com/) or in your programming language of choice.
+- timestamp: The date and time in ISO format YYYY-MM-DDThh:mm:ss.SSSZ.
+%the epoch timestamp that is returned from the device. It can be converted [online](https://www.epochconverter.com/) or in your programming language of choice.
 - time: a time marker from the device (in milliseconds), which resets to zero when the hardware initializes and is incremented over time (it might be more precise than the timestamp).
 - x: accelerometer data in the X direction
 - y: accelerometer data in the Y direction
