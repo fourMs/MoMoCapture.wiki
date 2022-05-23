@@ -1,5 +1,9 @@
 This wiki is for documenting the MoMoCapture app that is being developed in the [fourMs Lab](http://fourms.uio.no/) at University of Oslo. It was originally developed for [MusicLab](https://www.uio.no/ritmo/english/news-and-events/events/musiclab/) events, but is also used for other data collection procedures.
 
+## Data Collection
+
+The data is collected on the phone and sent to the [Nettskjema](https://nettskjema.no/) web form for storage. The forms to use are based on the content of [this text file](https://www.uio.no/ritmo/english/projects/musiclab/musiclab_app_nettskjema_multi.txt).
+
 ## Recorded Data
 
 The recorded data are packaged into a zip-file with two CSV files:
