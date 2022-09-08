@@ -2,7 +2,40 @@ This wiki is for documenting the MoMoCapture app that is being developed in the 
 
 ## Data Collection
 
-The data is collected on the phone and sent to the [Nettskjema](https://nettskjema.no/) web form for storage. The forms to use are based on the content of [this text file](https://www.uio.no/ritmo/english/projects/musiclab/musiclab_app_nettskjema_multi.txt).
+The data is collected on the phone and sent to the [Nettskjema](https://nettskjema.no/) web form for storage. The forms to use are based on the content of [this text file](https://www.uio.no/ritmo/english/projects/musiclab/musiclab_app_nettskjema_all.json). This JSON file has the following structure:
+
+```json
+{
+  "Data": {
+    "id": 0010,
+    "name": "data"
+  },
+  "ConsentForm": {
+    "id": 0011,
+    "name": "consent"
+  },
+  "WithdrawForm": {
+    "id": 0012,
+    "name": "withdraw"
+  },
+  "DynamicForms": [
+			{
+				"id": 0001,
+				"name": "Example Form 1"
+			},
+			{
+				"id": 0002,
+				"name": "Example Form 2"
+			},
+			{
+				"id": 003,
+				"name": "Example Form 3"
+			}
+		]
+}
+```
+
+The 'id' field is the form id in Nettskjema and the 'name' is any name that you consider appropriate for the form (the name is not currently used on any UI, but it could be useful in the future). In 'DynamicForms' you can add up to 15 elements that represent the forms for the specific experiment to perform. The current values that are used are shown in the file that is saved in the server [here.](https://www.uio.no/ritmo/english/projects/musiclab/musiclab_app_nettskjema_all.json)
 
 ## Recorded Data
 
@@ -13,7 +46,7 @@ The recorded data are packaged into a zip-file with two CSV files:
 
 Where *ISOdate* is a date in [ISO format](https://en.wikipedia.org/wiki/ISO_8601) but using a dash (-) instead of a colon (:) due to file naming restrictions. This format is the date and time in UTC *YYYY-MM-DDThh-mm-ss.SSSZ*. The *deviceID* is the identifier for the device, which means that all the files with this same ID belongs to the same device. (e.g. 2022-01-16T11-56-49.415Z_c67e7e60-e905-377a-1134-d65f2dba5ee9_dm.csv) 
 
-The data fileds are described more below.
+The data fields are described more below.
 
 ### Inertial Data
 
