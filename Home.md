@@ -37,6 +37,28 @@ The data is collected on the phone and sent to the [Nettskjema](https://nettskje
 
 The 'id' field is the form id in Nettskjema and the 'name' is any name that you consider appropriate for the form (the name is not currently used on any UI, but it could be useful in the future). In 'DynamicForms' you can add up to 15 elements that represent the forms for the specific experiment to perform. The current values that are used are shown in the file that is saved in the server [here.](https://www.uio.no/ritmo/english/projects/musiclab/musiclab_app_nettskjema_all.json)
 
+## Data Form
+
+The data form that collects the sensor data can be created by adding two fields to a new form as shown below. Ensure that the types of questions are the ones that are depicted in the image as well as the name of the fields (case sensitive).
+
+![dataFormEdit](https://user-images.githubusercontent.com/52606143/191055003-9bfb682b-d698-4042-af6a-2d45578badd6.jpg)
+
+In the 'Settings' tab be sure to have the next settings in the following parts:
+
+![dataFormSettingsDeliver](https://user-images.githubusercontent.com/52606143/191055891-8c995c03-2a65-47eb-9c59-712e65a355fb.jpg)
+
+![dataFormSettingsGeneralMessage](https://user-images.githubusercontent.com/52606143/191055921-961f43a8-64ce-4c0f-8aa8-e0da64a0d146.jpg)
+
+The permissions must be set to 'Everybody - without login':
+
+![dataFormPermissions](https://user-images.githubusercontent.com/52606143/191056134-b95781bc-4f69-4249-b5b3-82a80d7ab372.jpg)
+
+Once the form is ready and published, the 'id' in the the "Data" object from the .json configuration file must be changed to the number assigned to the new form and that can be found in the tab 'Collect Responses' as illustrated below.
+ 
+![dataFormCollectResponses](https://user-images.githubusercontent.com/52606143/191056455-3f8a008a-ba64-4884-86c1-302f4d865f68.jpg)
+
+Restart the app (close and open again if it was already opened) so that it can retrieve again the configuration file with the new settings, now you should be able to see the responses in the new data form on every capture.
+
 ## Recorded Data
 
 The recorded data are packaged into a zip-file with two CSV files:
